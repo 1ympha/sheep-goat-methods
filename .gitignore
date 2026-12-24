@@ -1,0 +1,19 @@
+# Restrict additions to source files and documentation.
+*
+!*/
+!.gitignore
+!.gitattributes
+!README.md
+!requirements.txt
+!*.sh
+!*.py
+!*.R
+!*.pl
+!*.awk
+!*.sbatch
+**/.*/
+**/__pycache__/
+data/
+results/
+work/
+.env*
