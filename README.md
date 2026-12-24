@@ -4,6 +4,8 @@ Reusable methods for population structure, ancestral-state inference, genetic bu
 
 The scripts are adapted from archived analyses. Repeated jobs have been consolidated into parameterized commands. The archive included checks against specific observed values. This version uses input and consistency checks instead. The modules are independent and require intermediate files.
 
+The [revision workflows](revision/README.md) cover breed-level LD, local PCA, ortholog overlap, allele concordance, polarized D and fd, divergence statistics and nested regulatory alignments up to ±50 kb. Start there for the updated analyses.
+
 ## Getting started
 
 Use Linux with Bash, Python 3.10 or newer, Perl and R. Install only the external tools needed for your modules. Run from the repository root with input and output directories outside the checkout. Some scripts require a new output directory. Keep Python assertions enabled.
@@ -70,4 +72,4 @@ The background requires unique identifiers, coordinates, scored-window coverage 
 
 ## Scope
 
-Raw-read processing, transcriptome workflows, introgression tests and the expanded nested-flank analysis are outside this collection. No observations, candidate identifiers, study figures, job logs or analysis outputs are included. Method parameters remain in the source. Scripts that generate tables write them locally when run.
+Raw-read processing and transcriptome workflows are outside this collection. No observations, candidate identifiers, study figures, job logs or analysis outputs are included. Method parameters remain in the source. Scripts that generate tables write them locally when run.
